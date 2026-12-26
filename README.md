@@ -31,7 +31,7 @@ Install-Module Microsoft.Graph.Authentication -Scope CurrentUser
 
 ## Download and run
 
-1. Download a single script from the `scripts` folder, or every script at once from the [latest release](https://github.com/sannavajjala/power-platform-scripts/releases/latest).
+1. Download a single script from the `scripts` folder, or every script at once as a [zip of the repository](https://github.com/sannavajjala/power-platform-scripts/archive/refs/heads/main.zip).
 2. Read the whole script before you run it.
 3. Files downloaded from the internet are blocked by Windows. After reading the script, unblock it:
 
